@@ -1,2 +1,2 @@
 # Practice-Github-Workflows
-to learn Github workflow
+To learn Github workflow
